@@ -99,7 +99,7 @@ AI 工具导航，快速筛选免费、实用、高效的网站资源
 | <img src="https://search.100ai.fun/favicon.ico" width="32" height="32" /> | [100AI](https://search.100ai.fun/) | **一站式聚合**，集成 GPT-4o、Claude 等多种模型 |
 | <img src="https://pcpc.ai/favicon.ico" width="32" height="32" /> | [PcPc.AI](https://pcpc.ai/) | **一站式AI平台**，聚合多种聊天、绘图、写作工具 |
 | <img src="https://smart-agi.com/favicon.ico" width="32" height="32" /> | [Smart-AI](https://smart-agi.com/) | **中转站**，GLM / DeepSeek / Kimi / Claude |
-
+| <img src="https://whizi.io/favicon-32x32.png" width="32" height="32" /> | [Whizi](https://whizi.io/) | **多模型平台**，一个订阅使用 GPT、Claude、Gemini、Grok、DeepSeek 等 280+ 个 AI 模型|
 
 ### 免费/公益 中转站点 (Free / Public Relay Sites)
 
@@ -361,7 +361,7 @@ AI 工具导航，快速筛选免费、实用、高效的网站资源
 | <img src="https://typeset.io/favicon.ico" width="32" height="32" /> | [SCISPACE](https://typeset.io/) | **论文搜索**，搜索论文，文献管理 |
 | <img src="https://www.humata.ai/favicon.ico" width="32" height="32" /> | [Humata](https://www.humata.ai/) | **阅读助手**，提高阅读效率，总结价值内容 |
 | <img src="https://magickpen.com/logo.png" width="32" height="32" /> | [MagickPen](https://magickpen.com/) | **文本生成**，创意文本内容生成 |
-| [Easy-Peasy.AI](http://easy-peasy.ai/) | **内容生成**，文本内容生成，营销文案 |
+| <img src="http://easy-peasy.ai/favicon-96x96.png" width="32" height="32" /> | [Easy-Peasy.AI](http://easy-peasy.ai/) | **内容生成**，文本内容生成，营销文案 |
 | <img src="https://cdn.prod.website-files.com/628288c5cd3e8411b90a36a4/6793eea386b5ac27242bb8eb_favicon_32x32px%20(1).png" width="32" height="32" /> | [Copy.ai](https://www.copy.ai/) | **营销内容**，营销内容生成，广告文案 |
 | <img src="https://chatexcel.com/logo.svg" width="32" height="32" /> | [ChatExcel](https://chatexcel.com/convert) | **表格处理**，AI表格处理，Excel分析 |
 | <img src="https://excelformulabot.com/favicon.ico" width="32" height="32" /> | [Excelformulabot](https://excelformulabot.com/) | **公式生成**，Excel公式生成，数据处理 |
@@ -410,6 +410,8 @@ AI 工具导航，快速筛选免费、实用、高效的网站资源
 | <img src="https://seovendor.co/wp-content/uploads/2022/03/cropped-seovendor_logo_favicon-32x32.jpg" width="32" height="32" /> | [SEO GPT](https://seovendor.co/) | **网站SEO**，AI驱动的SEO优化，排名提升 |
 | <img src="https://www.yarnit.app/favicon.ico" width="32" height="32" /> | [Yarnit](https://www.yarnit.app/) | **PPT/海报**，AI生成PPT或海报，视觉内容 |
 | <img src="https://www.socialecho.cn/image/logo/Logo-icon.svg" width="32" height="32" /> | [SocialEcho](https://www.socialecho.cn) | **出海/跨境**，面向出海企业、跨境卖家、创作者和营销团队的全社媒 AI 工作台 |
+
+
 ## 十、AI 工具导航站 (AI Tool Directories)
 
 | 图标 | 名称 | 简介 |
@@ -558,6 +560,7 @@ AI 工具导航，快速筛选免费、实用、高效的网站资源
 | <img src="https://countless.dev/icon.ico" width="32" height="32" /> | [AI Price Compare](https://countless.dev/) | **价格对比**，AI/LLM API价格对比，省钱利器 |
 | <img src="https://www.llm-prices.com/favicon.png" width="32" height="32" /> | [LLM Pricing](https://www.llm-prices.com/) | **API定价**，AI/LLM API价格对比，实时更新 |
 | <img src="https://pricepertoken.com/Adobe Express - file.png" width="32" height="32" /> | [PricePerToken](https://pricepertoken.com/) | **Token价格**，AI/LLM API价格对比，精准计算 |
+| <img src="https://aihot.news/favicon.ico" width="32" height="32" /> | [aihot.news](https://aihot.news/leaderboard/prices) | **Token价格**，AI/LLM API价格对比 |
 | <img src="https://forsale.spaceship-cdn.com/static/latest/3.latest/assets/fonts/favicon-16x16.png" width="32" height="32" /> | [巨浪 AI ](https://jvlangai.com/) | **中转站比价**，中转站比价 |
 | <img src="https://computer.tldraw.com/favicon.svg" width="32" height="32" /> | [tldraw computer](https://computer.tldraw.com/) | **工作流构建**，创建工作流以生成或转换数据 |
 | <img src="https://llm.datasette.io/favicon.ico" width="32" height="32" /> | [LLM](https://llm.datasette.io/) | **命令行工具**，LLM命令行工具，快速调用 |
@@ -572,7 +575,7 @@ AI 工具导航，快速筛选免费、实用、高效的网站资源
 | <img src="https://mottle.com/favicon.svg" width="32" height="32" /> | [Mottle](https://mottle.com/) | **自定义GPT**，构建自己的GPT，个性化助手 |
 | <img src="https://unlucid.ai/favicon.ico?v=1" width="32" height="32" /> | [Unlucid AI](https://unlucid.ai/) | **免费AI工具**，免费无限制AI工具，功能丰富 |
 | <img src="https://aicolors.co/ai-colors-assets/cropped-favicon-32x32.png" width="32" height="32" /> | [AI Colors](https://aicolors.co/) | **调色板生成**，AI调色板生成器，设计辅助 |
-
+| <img src="https://nagellm.com/_quelllm/assets/favicon-32.png" width="32" height="32" /> | [nagellm](https://nagellm.com/calculateur-vram/) | **哪个LLM 显存计算器**，输入模型参数量、量化方式和上下文长度，便可比较 FP16、Q8、Q4 的显存估算 |
 
 ## 最后 (Final Notes)
 [GitHub项目地址](https://github.com/andychu46/awesome-ai-nav/) 
