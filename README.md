@@ -338,6 +338,7 @@ AI 工具导航，快速筛选免费、实用、高效的网站资源
 | <img src="https://openclaw.ai/favicon.svg" width="32" height="32" /> | [OpenClaw](https://openclaw.ai/) | **行动AI**，真正执行代码的AI助手 |
 | <img src="https://cdn.qclaw.qq.com/qclaw/website/image/favicon.png" width="32" height="32" /> | [QClaw](https://qclaw.qq.com/) | **腾讯微信AI助手**，微信远程办公，协同开发 |
 | <img src="https://www.vostride.com/icon.png?icon.1muy1ymeud8i8.png" alt="agent-qa" width="32" height="32" /> | [agent-qa](https://vostride.com) | **自然语言测试**，支持 Web、Android 和 iOS，持久记忆引擎与经验证的自我改进，可通过 MCP 调用 |
+| <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231a1c1f'/%3E%3Cpath fill='none' stroke='%23f6f5f1' stroke-width='2.6' stroke-linecap='round' d='M8 20.5h16M11 15.5h10M14 10.5h4'/%3E%3C/svg%3E" width="32" height="32" /> | [云起远程开发电脑](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_andychu46) | **AI 编程云桌面**，浏览器打开即用，预装 VS Code、Claude Code、Codex、Gemini CLI、Cursor，换设备也能接着写代码；商业服务，免费试用 6 小时，AI 工具账号需自备（Claude 账号需自备，限 Anthropic 支持的国家/地区使用） |
 
 
 ## 六、写作与办公工具 (Writing & Office Tools)
