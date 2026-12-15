@@ -378,6 +378,7 @@ AI 工具导航，快速筛选免费、实用、高效的网站资源
 | <img src="https://proxify.poixe.com/x.svg" width="32" height="32" /> | [Proxify](https://proxify.poixe.com) | **API反向代理**，开源轻量，隐私保护 |
 | <img src="https://github.githubassets.com/favicon.ico" width="32" height="32" /> | [Agent Reach](https://github.com/Panniantong/Agent-Reach) | **智能体连接**，将AI智能体连接到主流互联网平台 |
 | <img src="https://xquik.com/logo-square.png" width="32" height="32" /> | [Xquik](https://xquik.com/) | **X平台应用**， AI 智能体提供公开 X 数据。支持帖子情感分析、REST、MCP 与 SDK |
+| <img src="https://github.githubassets.com/favicon.ico" width="32" height="32" /> | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | **开源健康知识与计算工具**，15 种语言医学科普（CC BY 4.0）、41 款浏览器端隐私临床计算器（37 款支持 MCP/OpenAPI）、5 个 Agent Skills 与零鉴权 Remote MCP |
 > ⚠️ **安全警告**：许多智能体以 root 权限运行，建议不要授予完全磁盘/root访问权限，强烈建议在容器、VPS 或虚拟机中运行。
 
 ## 八、浏览器插件 (Browser Extensions)
