@@ -338,6 +338,7 @@ AI 工具导航，快速筛选免费、实用、高效的网站资源
 | <img src="https://openclaw.ai/favicon.svg" width="32" height="32" /> | [OpenClaw](https://openclaw.ai/) | **行动AI**，真正执行代码的AI助手 |
 | <img src="https://cdn.qclaw.qq.com/qclaw/website/image/favicon.png" width="32" height="32" /> | [QClaw](https://qclaw.qq.com/) | **腾讯微信AI助手**，微信远程办公，协同开发 |
 | <img src="https://www.vostride.com/icon.png?icon.1muy1ymeud8i8.png" alt="agent-qa" width="32" height="32" /> | [agent-qa](https://vostride.com) | **自然语言测试**，支持 Web、Android 和 iOS，持久记忆引擎与经验证的自我改进，可通过 MCP 调用 |
+| <img src="https://orkas.ai/res/orkas.png" alt="agent-qa" width="32" height="32" /> | [Orkas](https://orkas.ai/?source=gh_andychunav) | **AI办公助手**，开源、本地优先、支持 macOS 和 Windows 的多 Agent AI 桌面客户端。超强指挥官协调专家 Agent，共同完成复杂工作。 |
 
 
 ## 六、写作与办公工具 (Writing & Office Tools)
