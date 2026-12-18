@@ -411,6 +411,7 @@ AI 工具导航，快速筛选免费、实用、高效的网站资源
 | <img src="https://seovendor.co/wp-content/uploads/2022/03/cropped-seovendor_logo_favicon-32x32.jpg" width="32" height="32" /> | [SEO GPT](https://seovendor.co/) | **网站SEO**，AI驱动的SEO优化，排名提升 |
 | <img src="https://www.yarnit.app/favicon.ico" width="32" height="32" /> | [Yarnit](https://www.yarnit.app/) | **PPT/海报**，AI生成PPT或海报，视觉内容 |
 | <img src="https://www.socialecho.cn/image/logo/Logo-icon.svg" width="32" height="32" /> | [SocialEcho](https://www.socialecho.cn) | **出海/跨境**，面向出海企业、跨境卖家、创作者和营销团队的全社媒 AI 工作台 |
+| <img src="https://www.spokesx.com/favicon.ico" width="32" height="32" /> | [SpokesX](https://www.spokesx.com/) | **AI发言人营销视频**，面向出海品牌与营销团队的多品牌空间 AI 口播与短视频工作台（付费方案 $35/月起），附 14 款免登录零上传[音视频与 Video SEO 工具](https://www.spokesx.com/tools) |
 
 
 ## 十、AI 工具导航站 (AI Tool Directories)
