@@ -316,6 +316,7 @@ AI 工具导航，快速筛选免费、实用、高效的网站资源
 | <img src="https://i0.wp.com/anyvoicelab.com/wp-content/uploads/2024/12/any-voice-lab-logo.png?fit=32%2C32&#038;ssl=1" width="32" height="32" /> | [AnyVoiceLab](https://anyvoicelab.com/voice-cloning/) | **声音克隆**，无需注册，快速克隆 |
 | <img src="https://www.allvoicelab.com/favicon.ico" width="32" height="32" /> | [AllVoiceLab](https://www.allvoicelab.com/) | **声音克隆平台**，专业级声音克隆服务 |
 | <img src="https://playground.zyphra.com/favicon.ico" width="32" height="32" /> | [Zyphra](https://playground.zyphra.com/audio) | **声音克隆**，Zyphra平台，高质量语音生成 |
+| - | [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 |
 
 ## 五、编程与开发工具 (Coding & Developer Tools)
 
