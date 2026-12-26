@@ -444,6 +444,7 @@ AI 工具导航，快速筛选免费、实用、高效的网站资源
 | <img src="https://www.usbot.net/favicon.ico" width="32" height="32" /> | [AI导航星](https://www.usbot.net/) | **万级AI工具**，1万+ AI工具，分类详尽 |
 | <img src="https://www.aitoolsaver.com/aitoolsaver-favicon-new.ico" width="32" height="32" /> | [AI Tool Saver](https://www.aitoolsaver.com/) | **AI软件优惠**，AI软件优惠与精选，省钱利器 |
 | <img src="https://www.uisdc.com/favicon.ico" width="32" height="32" /> | [优设AI导航](https://hao.uisdc.com/ai/) | **专业AIGC导航**，优设旗下，专业设计工具 |
+| <img src="https://shukaplanet.com/assets/brand/planet.svg" width="32" height="32" /> | [数卡星球 Shuka Planet](https://shukaplanet.com/) | **AI订阅比价**，ChatGPT Plus/Claude/Gemini 等订阅逐店报价、直充与成品号分型标注、质保与更新时间披露，含 API 价格查询与成本计算器 |
 ## 十一、AI 提示词与越狱 (AI Prompts & Jailbreaks)
 
 | 图标 | 名称 | 简介 |
